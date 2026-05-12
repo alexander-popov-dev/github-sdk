@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "github-sdk"
+version = "0.1.0"
+packages = [
+    { include = "core", from = "src" },
+    { include = "platforms", from = "src" },
+]
+
+[tool.poetry.dependencies]
+python = "^3.13"
+requests = "^2.32.3"
+
+[tool.poetry.group.local.dependencies]
+mypy = "^2.0.0"
+wemake-python-styleguide = "^1.6.2"
+types-requests = "^2.33.0.20260508"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
